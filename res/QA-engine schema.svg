@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="800"
+   height="640"
+   viewBox="0 0 211.66666 169.33333"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
+   sodipodi:docname="QA-engine schema.svg"
+   inkscape:export-filename="./QA-engine-schema.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.99667969"
+     inkscape:cx="258.64418"
+     inkscape:cy="328.45511"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     units="px"
+     inkscape:window-width="1920"
+     inkscape:window-height="1016"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Livello 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-127.66665)">
+    <path
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 45.295687,10.675452 v 1.71101 h -4.724259 v 1.62419 h 4.724259 v 1.71049 l 2.969845,-2.52284 z"
+       id="rect861"
+       inkscape:connector-curvature="0" />
+    <g
+       id="g1023"
+       transform="translate(0,-107.69972)">
+      <g
+         transform="translate(1.3052965e-5)"
+         id="g1010">
+        <rect
+           style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect962"
+           width="22.870529"
+           height="28.972445"
+           x="285.40979"
+           y="236.40912"
+           ry="1.90388" />
+        <g
+           id="g979"
+           transform="translate(-0.036973,-1.4761251)">
+          <rect
+             ry="0.50503379"
+             y="244.07603"
+             x="288.70654"
+             height="1.0100676"
+             width="16.350969"
+             id="rect964"
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect966"
+             width="16.350969"
+             height="1.0100676"
+             x="288.70654"
+             y="259.65683"
+             ry="0.50503379" />
+          <rect
+             ry="0.50508958"
+             y="247.97118"
+             x="288.70654"
+             height="1.0101792"
+             width="9.7429857"
+             id="rect968"
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect970"
+             width="11.678702"
+             height="1.0100676"
+             x="288.70654"
+             y="251.86644"
+             ry="0.50503379" />
+          <rect
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect972"
+             width="6.4718952"
+             height="1.0101792"
+             x="288.70654"
+             y="255.76157"
+             ry="0.50508958" />
+        </g>
+      </g>
+      <path
+         id="path995"
+         d="m 297.15209,226.5783 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 v -25.16487 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         style="opacity:1;fill:#e6e6e6;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         style="opacity:1;fill:#b3b3b3;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 293.87261,229.85524 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 V 231.759 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         id="path999" />
+      <path
+         id="path1001"
+         d="m 290.59313,233.13218 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 v -25.16487 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         style="opacity:1;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <rect
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.60000006, 3.60000006;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect815"
+       width="193.54274"
+       height="150.14609"
+       x="9.0619612"
+       y="140.25941" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611107px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="8.578516"
+       y="137.2356"
+       id="text819"><tspan
+         sodipodi:role="line"
+         id="tspan817"
+         x="8.578516"
+         y="137.2356"
+         style="stroke-width:0.26458332px">QA-engine</tspan></text>
+    <rect
+       style="opacity:1;fill:#ffccaa;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect837"
+       width="24.620129"
+       height="16.798941"
+       x="64.7603"
+       y="146.52895" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611107px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="77.072342"
+       y="156.53355"
+       id="text853"><tspan
+         sodipodi:role="line"
+         id="tspan851"
+         x="77.072342"
+         y="156.53355"
+         style="text-align:center;text-anchor:middle;stroke-width:0.26458332px">HTTP API</tspan></text>
+    <path
+       inkscape:connector-curvature="0"
+       id="path868"
+       d="m 73.208069,141.45815 h -2.13366 v -5.89124 h -2.0254 v 5.89124 h -2.133011 l 3.146021,3.70345 z"
+       style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 86.512149,139.27036 h -2.13366 v 5.89124 h -2.02539 v -5.89124 h -2.13302 l 3.14603,-3.70345 z"
+       id="path872"
+       inkscape:connector-curvature="0" />
+    <g
+       id="g1403"
+       transform="translate(-1.0803318e-6,96.231159)">
+      <text
+         id="text841"
+         y="83.067886"
+         x="77.278946"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611107px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="text-align:center;text-anchor:middle;stroke-width:0.26458332px"
+           y="83.067886"
+           x="77.278946"
+           id="tspan839"
+           sodipodi:role="line">QA-INTEGRATOR</tspan></text>
+      <rect
+         y="74.969086"
+         x="53.727005"
+         height="12.987319"
+         width="47.197819"
+         id="rect879"
+         style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    </g>
+    <g
+       id="g899"
+       transform="translate(-30.988838,-6.087441)">
+      <text
+         id="text845"
+         y="224.98305"
+         x="69.785118"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611107px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-size:3.52777767px;text-align:center;text-anchor:middle;stroke-width:0.26458332px"
+           y="224.98305"
+           x="69.785118"
+           id="tspan843"
+           sodipodi:role="line">QA-MODEL</tspan></text>
+      <rect
+         y="218.28415"
+         x="57.651028"
+         height="10.928354"
+         width="24.388298"
+         id="rect881"
+         style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    </g>
+    <g
+       transform="translate(45.950314,-6.087441)"
+       id="g935">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611107px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="69.785118"
+         y="224.98305"
+         id="text931"><tspan
+           sodipodi:role="line"
+           id="tspan929"
+           x="69.785118"
+           y="224.98305"
+           style="font-size:3.52777767px;text-align:center;text-anchor:middle;stroke-width:0.26458332px">QA-MODEL</tspan></text>
+      <rect
+         style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect933"
+         width="24.388298"
+         height="10.928354"
+         x="57.651028"
+         y="218.28415" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.91685486px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458329px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="70.908936"
+       y="218.838"
+       id="text947"><tspan
+         sodipodi:role="line"
+         id="tspan945"
+         x="70.908936"
+         y="218.838"
+         style="stroke-width:0.26458329px">...</tspan></text>
+    <g
+       id="g1131"
+       transform="translate(0.63931779,96.231159)">
+      <path
+         inkscape:connector-curvature="0"
+         id="path1125"
+         d="m 76.777572,71.766476 h -1.199726 v -3.312559 h -1.138853 v 3.312559 h -1.199361 l 1.768962,2.082396 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 80.165083,70.536313 h -1.199726 v 3.312559 h -1.138848 v -3.312559 h -1.199365 l 1.768966,-2.082396 z"
+         id="path1127"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       transform="rotate(30,-150.24256,96.898028)"
+       id="g1137">
+      <path
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 76.777572,71.766476 h -1.199726 v -3.312559 h -1.138853 v 3.312559 h -1.199361 l 1.768962,2.082396 z"
+         id="path1133"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1135"
+         d="m 80.165083,70.536313 h -1.199726 v 3.312559 h -1.138848 v -3.312559 h -1.199365 l 1.768966,-2.082396 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    </g>
+    <g
+       id="g1143"
+       transform="matrix(-0.8660254,0.5,0.5,0.8660254,126.08304,88.103156)">
+      <path
+         inkscape:connector-curvature="0"
+         id="path1139"
+         d="m 76.777572,71.766476 h -1.199726 v -3.312559 h -1.138853 v 3.312559 h -1.199361 l 1.768962,2.082396 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 80.165083,70.536313 h -1.199726 v 3.312559 h -1.138848 v -3.312559 h -1.199365 l 1.768966,-2.082396 z"
+         id="path1141"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g1163"
+       transform="translate(-1.0803318e-6,96.231159)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.05694437px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="38.796295"
+         y="102.19433"
+         id="text903"><tspan
+           id="tspan912"
+           sodipodi:role="line"
+           x="38.796295"
+           y="102.19433"
+           style="font-size:3.52777767px;text-align:center;text-anchor:middle;stroke-width:0.26458332px">QA-INTEGRATOR-MODEL n°1</tspan></text>
+      <rect
+         style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect905"
+         width="47.742641"
+         height="10.453209"
+         x="14.985019"
+         y="95.732994" />
+    </g>
+    <g
+       id="g1171"
+       transform="translate(76.939151,96.231159)">
+      <text
+         id="text1167"
+         y="102.19433"
+         x="38.796295"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.05694437px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-size:3.52777767px;text-align:center;text-anchor:middle;stroke-width:0.26458332px"
+           y="102.19433"
+           x="38.796295"
+           sodipodi:role="line"
+           id="tspan1165">QA-INTEGRATOR-MODEL n°2</tspan></text>
+      <rect
+         y="95.732994"
+         x="14.985019"
+         height="10.453209"
+         width="47.742641"
+         id="rect1169"
+         style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    </g>
+    <g
+       id="g1207"
+       transform="translate(-1.3206049,178.78004)">
+      <text
+         id="text857"
+         y="83.400093"
+         x="175.26903"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611107px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="text-align:center;text-anchor:middle;stroke-width:0.26458332px"
+           y="83.400093"
+           x="175.26903"
+           id="tspan855"
+           sodipodi:role="line">DELETION</tspan><tspan
+           id="tspan859"
+           style="text-align:center;text-anchor:middle;stroke-width:0.26458332px"
+           y="88.444817"
+           x="175.26903"
+           sodipodi:role="line">CRON JOB</tspan></text>
+      <rect
+         style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect1192"
+         width="29.323832"
+         height="16.798941"
+         x="160.62625"
+         y="76.280151" />
+    </g>
+    <g
+       style="stroke-width:2.22411084"
+       id="g1239"
+       transform="matrix(0.44961785,0,0,0.44961785,-103.73842,154.26759)">
+      <g
+         style="stroke-width:2.22411084"
+         id="g1231"
+         transform="translate(1.3052965e-5)">
+        <rect
+           ry="1.90388"
+           y="236.40912"
+           x="285.40979"
+           height="28.972445"
+           width="22.870529"
+           id="rect1217"
+           style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+        <g
+           style="stroke-width:2.22411084"
+           transform="translate(-0.036973,-1.4761251)"
+           id="g1229">
+          <rect
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect1219"
+             width="16.350969"
+             height="1.0100676"
+             x="288.70654"
+             y="244.07603"
+             ry="0.50503379" />
+          <rect
+             ry="0.50503379"
+             y="259.65683"
+             x="288.70654"
+             height="1.0100676"
+             width="16.350969"
+             id="rect1221"
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect1223"
+             width="9.7429857"
+             height="1.0101792"
+             x="288.70654"
+             y="247.97118"
+             ry="0.50508958" />
+          <rect
+             ry="0.50503379"
+             y="251.86644"
+             x="288.70654"
+             height="1.0100676"
+             width="11.678702"
+             id="rect1225"
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             ry="0.50508958"
+             y="255.76157"
+             x="288.70654"
+             height="1.0101792"
+             width="6.4718952"
+             id="rect1227"
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+        </g>
+      </g>
+      <path
+         inkscape:connector-curvature="0"
+         style="opacity:1;fill:#e6e6e6;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 297.15209,226.5783 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 v -25.16487 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         id="path1233" />
+      <path
+         id="path1235"
+         d="m 293.87261,229.85524 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 V 231.759 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         style="opacity:1;fill:#b3b3b3;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         style="opacity:1;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 290.59313,233.13218 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 v -25.16487 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         id="path1237" />
+    </g>
+    <g
+       transform="matrix(0.44961785,0,0,0.44961785,-82.444751,154.26759)"
+       id="g1263"
+       style="stroke-width:2.22411084">
+      <g
+         transform="translate(1.3052965e-5)"
+         id="g1255"
+         style="stroke-width:2.22411084">
+        <rect
+           style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect1241"
+           width="22.870529"
+           height="28.972445"
+           x="285.40979"
+           y="236.40912"
+           ry="1.90388" />
+        <g
+           id="g1253"
+           transform="translate(-0.036973,-1.4761251)"
+           style="stroke-width:2.22411084">
+          <rect
+             ry="0.50503379"
+             y="244.07603"
+             x="288.70654"
+             height="1.0100676"
+             width="16.350969"
+             id="rect1243"
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect1245"
+             width="16.350969"
+             height="1.0100676"
+             x="288.70654"
+             y="259.65683"
+             ry="0.50503379" />
+          <rect
+             ry="0.50508958"
+             y="247.97118"
+             x="288.70654"
+             height="1.0101792"
+             width="9.7429857"
+             id="rect1247"
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect1249"
+             width="11.678702"
+             height="1.0100676"
+             x="288.70654"
+             y="251.86644"
+             ry="0.50503379" />
+          <rect
+             style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect1251"
+             width="6.4718952"
+             height="1.0101792"
+             x="288.70654"
+             y="255.76157"
+             ry="0.50508958" />
+        </g>
+      </g>
+      <path
+         id="path1257"
+         d="m 297.15209,226.5783 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 v -25.16487 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         style="opacity:1;fill:#e6e6e6;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         style="opacity:1;fill:#b3b3b3;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 293.87261,229.85524 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 V 231.759 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         id="path1259" />
+      <path
+         id="path1261"
+         d="m 290.59313,233.13218 c -1.05474,0 -1.90426,0.84901 -1.90426,1.90376 v 0.29765 h 18.76525 c 1.05474,0 1.90376,0.84901 1.90376,1.90376 v 24.86722 h 0.29766 c 1.05476,0 1.90428,-0.84901 1.90428,-1.90376 v -25.16487 c 0,-1.05475 -0.84952,-1.90376 -1.90428,-1.90376 z"
+         style="opacity:1;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.3344667;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <rect
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.60000002, 3.60000002;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect1265"
+       width="131.07611"
+       height="41.993122"
+       x="15.078678"
+       y="242.4631" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.23135781px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="66.590546"
+       y="240.17752"
+       id="text1269"><tspan
+         sodipodi:role="line"
+         id="tspan1267"
+         x="66.590546"
+         y="240.17752"
+         style="stroke-width:0.26458332px">Tmp predictions files</tspan></text>
+    <rect
+       y="248.9767"
+       x="20.10454"
+       height="28.656656"
+       width="44.663715"
+       id="rect1271"
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.5999999;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.59999976, 3.59999976;stroke-dashoffset:0;stroke-opacity:1" />
+    <text
+       id="text1275"
+       y="247.01468"
+       x="19.537355"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.33968616px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332px"
+         y="247.01468"
+         x="19.537355"
+         id="tspan1273"
+         sodipodi:role="line">Request n°1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.26045084px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="31.93564"
+       y="252.85085"
+       id="text1281"><tspan
+         sodipodi:role="line"
+         id="tspan1277"
+         x="31.93564"
+         y="252.85085"
+         style="text-align:center;text-anchor:middle;stroke-width:0.26458332px">prediction with</tspan><tspan
+         id="tspan1279"
+         sodipodi:role="line"
+         x="31.93564"
+         y="255.33734"
+         style="text-align:center;text-anchor:middle;stroke-width:0.26458332px">MODEL n°1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.91685486px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458329px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="69.848145"
+       y="264.36063"
+       id="text1285"><tspan
+         sodipodi:role="line"
+         id="tspan1283"
+         x="69.848145"
+         y="264.36063"
+         style="stroke-width:0.26458329px">...</tspan></text>
+    <text
+       id="text1289"
+       y="265.12256"
+       x="40.128162"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.23840857px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458329px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458329px"
+         y="265.12256"
+         x="40.128162"
+         id="tspan1287"
+         sodipodi:role="line">...</tspan></text>
+    <text
+       id="text1295"
+       y="252.85085"
+       x="53.229298"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.26045084px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="text-align:center;text-anchor:middle;stroke-width:0.26458332px"
+         y="252.85085"
+         x="53.229298"
+         id="tspan1291"
+         sodipodi:role="line">prediction with</tspan><tspan
+         style="text-align:center;text-anchor:middle;stroke-width:0.26458332px"
+         y="255.33734"
+         x="53.229298"
+         sodipodi:role="line"
+         id="tspan1293">MODEL n°2</tspan></text>
+    <rect
+       y="208.49838"
+       x="24.192068"
+       height="18.324976"
+       width="106.26769"
+       id="rect1297"
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.60000002;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.5999999, 3.5999999;stroke-dashoffset:0;stroke-opacity:1" />
+    <text
+       id="text1301"
+       y="198.76544"
+       x="70.908936"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.91685486px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458329px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458329px"
+         y="198.76544"
+         x="70.908936"
+         id="tspan1299"
+         sodipodi:role="line">...</tspan></text>
+    <text
+       id="text1305"
+       y="207.16544"
+       x="59.401001"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.23135781px;line-height:110.00000238%;font-family:Cabin;-inkscape-font-specification:Cabin;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332px"
+         y="207.16544"
+         x="59.401001"
+         id="tspan1303"
+         sodipodi:role="line">&quot;actual_models&quot; directory</tspan></text>
+    <g
+       id="g1313"
+       transform="translate(1.1779049,96.231159)">
+      <path
+         sodipodi:nodetypes="cccccccc"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 37.883382,113.01172 h -1.199726 v -5.25274 h -1.138853 v 5.25274 h -1.199361 l 1.768962,2.0824 z"
+         id="path1145"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1309"
+         d="m 37.473485,109.84138 h 1.199726 v 5.25274 h 1.138853 v -5.25274 h 1.199361 l -1.768962,-2.0824 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:nodetypes="cccccccc" />
+    </g>
+    <g
+       id="g1319"
+       transform="translate(78.117057,96.231159)">
+      <path
+         inkscape:connector-curvature="0"
+         id="path1315"
+         d="m 37.883382,113.01172 h -1.199726 v -5.25274 h -1.138853 v 5.25274 h -1.199361 l 1.768962,2.0824 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:nodetypes="cccccccc" />
+      <path
+         sodipodi:nodetypes="cccccccc"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 37.473485,109.84138 h 1.199726 v 5.25274 h 1.138853 v -5.25274 h 1.199361 l -1.768962,-2.0824 z"
+         id="path1317"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g1333"
+       transform="translate(2.2398578,96.231159)">
+      <path
+         inkscape:connector-curvature="0"
+         id="path1321"
+         d="m 17.599971,143.04087 h -1.199726 v -35.34531 h -1.138853 v 35.34531 h -1.199361 l 1.768962,2.0824 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:nodetypes="cccccccc" />
+      <path
+         sodipodi:nodetypes="cccccccc"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 16.912906,109.77796 h 1.199726 v 35.34531 h 1.138853 v -35.34531 h 1.199361 l -1.768962,-2.0824 z"
+         id="path1329"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g1339"
+       transform="translate(117.9369,96.231159)">
+      <path
+         sodipodi:nodetypes="cccccccc"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 17.599971,143.04087 h -1.199726 v -35.34531 h -1.138853 v 35.34531 h -1.199361 l 1.768962,2.0824 z"
+         id="path1335"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1337"
+         d="m 16.912906,109.77796 h 1.199726 v 35.34531 h 1.138853 v -35.34531 h 1.199361 l -1.768962,-2.0824 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:nodetypes="cccccccc" />
+    </g>
+    <g
+       id="g1353"
+       transform="translate(8.3020204,96.231159)">
+      <path
+         inkscape:connector-curvature="0"
+         id="path1341"
+         d="M 30.937446,142.91662 H 29.73772 v -15.30999 h -1.138853 v 15.30999 h -1.199361 l 1.768962,2.0824 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:nodetypes="cccccccc" />
+      <path
+         sodipodi:nodetypes="cccccccc"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 33.70913,129.68903 h -1.199726 v 15.30999 H 31.370551 V 129.68903 H 30.17119 l 1.768962,-2.0824 z"
+         id="path1349"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       transform="translate(85.241172,96.231159)"
+       id="g1359">
+      <path
+         sodipodi:nodetypes="cccccccc"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="M 30.937446,142.91662 H 29.73772 v -15.30999 h -1.138853 v 15.30999 h -1.199361 l 1.768962,2.0824 z"
+         id="path1355"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1357"
+         d="m 33.70913,129.68903 h -1.199726 v 15.30999 H 31.370551 V 129.68903 H 30.17119 l 1.768962,-2.0824 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:nodetypes="cccccccc" />
+    </g>
+    <g
+       transform="rotate(90,18.457918,205.21523)"
+       id="g1409">
+      <path
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 76.777572,71.766476 h -1.199726 v -3.312559 h -1.138853 v 3.312559 h -1.199361 l 1.768962,2.082396 z"
+         id="path1405"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1407"
+         d="m 80.165083,70.536313 h -1.199726 v 3.312559 h -1.138848 v -3.312559 h -1.199365 l 1.768966,-2.082396 z"
+         style="opacity:1;fill:#0044aa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.59999996;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    </g>
+  </g>
+</svg>
