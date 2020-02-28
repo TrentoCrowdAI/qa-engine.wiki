@@ -1,5 +1,11 @@
 
 # Quick start
+## Requirements
+```
+Python 3
+Python 2.7 (qa-bert dependency)
+```
+
 ## Cloning the project
 Clone the repository with
 ```
@@ -8,7 +14,7 @@ git clone https://github.com/TrentoCrowdAI/qa-engine/
 
 ## Create python virtual environment
 ```
-virtualenv -p python venv3.7
+virtualenv -p python3 venv3.7
 ```
 
 ## Configure the project
@@ -32,13 +38,14 @@ If you want to have full control on the preparation of the environment you have 
 1. Enter in the python virtual environment
 `source venv3.7/bin/activate`
 2. Download python dependencies
-`pip install -r requirements.txt`
+`pip install -r requirements_python2.txt`
+`pip3 install -r requirements_python3.txt`
 3. Download QA-models resources
 `bash prepare_environment.sh`
 
 ## Start the QA-engine
 For testing purposes you can launch:
-`python app.py`
+`python3 app.py`
 The API service will listen on port 5000.
 
 Otherwise, in production environment you can run the service in background with:
