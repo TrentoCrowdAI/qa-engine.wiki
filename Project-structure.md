@@ -19,7 +19,8 @@ qa-engine
 ├── service_start.sh
 ├── service_stop.sh
 ├── service_update.sh
-└── requirements.txt
+└── requirements_python2.txt
+└── requirements_python3.txt
 ```
 
 # Project structure explanation
@@ -79,6 +80,10 @@ Above will be analyzed each significant folder and significant file.
 
   Script that updates the code from the repo.
 
-## ```requirements.txt```
+## ```requirements_python2.txt```
 
-  Pip requirements for the project
+  Pip requirements for python 2 stuff
+
+## ```requirements_python3.txt```
+
+  Pip requirements for python 3 stuff
